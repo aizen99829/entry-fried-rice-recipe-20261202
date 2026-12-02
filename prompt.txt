@@ -1,0 +1,22 @@
+Build task: create a make.fun bounty entry for "The Seriously Upgraded
+Fried Rice Recipe" as a small deterministic Python program.
+
+The program (main.py, the entrypoint, standard library only) prints one
+complete upgraded fried rice recipe, serves 2, about 25 minutes total.
+It must include: a sauce section with measured amounts (kecap manis,
+light and dark soy sauce, oyster sauce, sesame oil, sugar, white
+pepper), protein with a short marinade, vegetables, eggs, and
+aromatics (garlic, ginger, chilli, spring onions); numbered cooking
+steps, each with a time and a heat level; two recipe variations; and
+three tips for keeping the rice separate and smoky (cold day-old rice,
+a very hot uncrowded wok with resting time for char, sauce around the
+wok edge and never a lid).
+
+Technical constraints: the program prints the recipe to stdout first,
+then best-effort writes the same text to /output/entry.txt (or to the
+directory in MAKEFUN_OUTPUT_DIR when set), never writes any file to
+the current working directory before printing, always exits 0, runs in
+under 10 seconds, and is deterministic (two runs produce identical
+output). The README must carry the three make.fun badges from the
+start. The repo is a public GitHub repository created after the
+competition opened, anchored by the official kit init.
